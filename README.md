@@ -26,6 +26,11 @@ I build ready-to-use scrapers and data tools on the [Apify Store](https://apify.
 | [Flashscore Scraper](https://apify.com/karioski/flashscore-scraper) | Live scores, results and fixtures |
 | [Website to Markdown Crawler](https://apify.com/karioski/website-to-markdown-crawler) | Clean Markdown from websites for LLM and RAG |
 | [RAG Web Search Browser](https://apify.com/karioski/rag-web-search-browser) | Live web search for AI agents (MCP and Standby) |
+| [Spotify Scraper](https://apify.com/karioski/spotify-scraper) | Playlists, albums, artists and tracks |
+| [Reed Jobs Scraper](https://apify.com/karioski/reed-jobs-scraper) | UK jobs with salaries and companies |
+| [Bayt Jobs Scraper](https://apify.com/karioski/bayt-jobs-scraper) | Gulf and Middle East jobs |
+| [Dice Jobs Scraper](https://apify.com/karioski/dice-jobs-scraper) | US tech jobs with skills and salaries |
+| [Craigslist Scraper](https://apify.com/karioski/craigslist-scraper) | For sale, housing, cars, jobs and gigs |
 
 ## Guides
 
