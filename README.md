@@ -8,10 +8,15 @@ I build ready-to-use scrapers and data tools on the [Apify Store](https://apify.
 |---|---|
 | [Google Maps Scraper](https://apify.com/karioski/google-maps-scraper) | Local business leads with emails and social profiles |
 | [Contact Details Scraper](https://apify.com/karioski/contact-details-scraper) | Emails, phones and socials from a list of websites |
+| [Facebook Ads Library Scraper](https://apify.com/karioski/facebook-ads-library-scraper) | Competitor ads from the Meta Ad Library: text, CTA and landing page |
+| [Google Ads Transparency Scraper](https://apify.com/karioski/google-ads-transparency-scraper) | Competitor Search, YouTube and Display ads |
 | [Airbnb Scraper](https://apify.com/karioski/airbnb-scraper) | Listings, total prices, ratings, hosts and amenities |
 | [Google Flights Scraper](https://apify.com/karioski/google-flights-scraper) | Flight prices, airlines, stops and CO2 |
 | [Google Hotels Scraper](https://apify.com/karioski/google-hotels-scraper) | Hotel prices, ratings, deals and booking sites |
 | [Amazon Scraper](https://apify.com/karioski/amazon-scraper) | Prices, best-seller rank and sales volume |
+| [Amazon Best Sellers Scraper](https://apify.com/karioski/amazon-bestsellers-scraper) | Top 100, new releases and movers for any category |
+| [Amazon Review Insights](https://apify.com/karioski/amazon-reviews-scraper) | Rating breakdown and what customers praise or complain about |
+| [AliExpress Scraper](https://apify.com/karioski/aliexpress-scraper) | Products by orders sold, prices and shipping |
 | [LinkedIn Jobs Scraper](https://apify.com/karioski/linkedin-jobs-scraper) | Job posts with salaries and applicant counts |
 | [YouTube Scraper](https://apify.com/karioski/youtube-scraper) | Videos, channels and search results |
 | [YouTube Transcript Scraper](https://apify.com/karioski/youtube-transcript-scraper) | Subtitles as text, SRT and VTT for whole channels |
@@ -24,8 +29,8 @@ I build ready-to-use scrapers and data tools on the [Apify Store](https://apify.
 
 ## Guides
 
-Step-by-step tutorials are on [dev.to](https://dev.to/rabah_karaouat_e35d5e348e).
+Step-by-step tutorials with code: [dev.to/karioski](https://dev.to/karioski) and [Medium @karioski](https://medium.com/@karioski).
 
 ## Contact
 
-Questions or a scraper you need? Open an issue on any Actor page on Apify, or connect with me on LinkedIn: [KARIOSKI Data Tools](https://www.linkedin.com/company/karioski/).
+Questions or a scraper you need? Open an issue on any Actor page on Apify, or connect on LinkedIn: [KARIOSKI Data Tools](https://www.linkedin.com/company/karioski/).
