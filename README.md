@@ -31,6 +31,11 @@ I build ready-to-use scrapers and data tools on the [Apify Store](https://apify.
 | [Bayt Jobs Scraper](https://apify.com/karioski/bayt-jobs-scraper) | Gulf and Middle East jobs |
 | [Dice Jobs Scraper](https://apify.com/karioski/dice-jobs-scraper) | US tech jobs with skills and salaries |
 | [Craigslist Scraper](https://apify.com/karioski/craigslist-scraper) | For sale, housing, cars, jobs and gigs |
+| [Vinted Scraper](https://apify.com/karioski/vinted-scraper) | Second-hand fashion prices, brands, sizes and favourites in 22 countries |
+| [OLX Scraper](https://apify.com/karioski/olx-scraper) | Classified ads in Poland, Portugal, Romania, Bulgaria and more |
+| [YouTube Channel Scraper](https://apify.com/karioski/youtube-channel-scraper) | Creators with subscribers, country, socials and public emails |
+| [Website Screenshot](https://apify.com/karioski/website-screenshot) | Full-page screenshots on desktop and mobile as PNG, JPEG or PDF |
+| [Google News Scraper](https://apify.com/karioski/google-news-scraper) | News articles by keyword, country and language with full text |
 
 ## Guides
 
